@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random YouTube</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎲 Random YouTube</h1>
+        
+        <div class="controls">
+            <button class="btn active" data-type="popular">🔥 Популярные</button>
+            <button class="btn" data-type="unpopular">😴 Непопулярные</button>
+        </div>
+        
+        <button id="randomBtn" class="random-btn">🎯 Случайное видео</button>
+        
+        <div id="videoContainer" class="video-container">
+            <div class="placeholder">
+                <p>Нажми кнопку чтобы получить случайное видео</p>
+            </div>
+        </div>
+        
+        <div id="videoInfo" class="video-info"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

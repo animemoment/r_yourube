@@ -1,0 +1,65 @@
+.video-link {
+    display: inline-block;
+    padding: 15px 30px;
+    background: linear-gradient(135deg, #ff0000 0%, #cc0000 100%);
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 1.1rem;
+    margin: 15px 0;
+    transition: all 0.3s;
+    box-shadow: 0 5px 20px rgba(255, 0, 0, 0.3);
+}
+
+.video-link:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(255, 0, 0, 0.5);
+}
+
+.video-url {
+    display: flex;
+    gap: 10px;
+    margin: 15px 0;
+    flex-wrap: wrap;
+}
+
+.video-url input {
+    flex: 1;
+    min-width: 200px;
+    padding: 12px 15px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    background: #f8f9fa;
+    color: #333;
+}
+
+.copy-btn {
+    padding: 12px 25px;
+    background: #667eea;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s;
+}
+
+.copy-btn:hover {
+    background: #764ba2;
+    transform: translateY(-2px);
+}
+
+.video-id {
+    margin-top: 10px;
+    color: #999;
+    font-size: 0.85rem;
+}
+
+.video-id code {
+    background: #f0f0f0;
+    padding: 3px 8px;
+    border-radius: 4px;
+    font-family: 'Courier New', monospace;
+}
